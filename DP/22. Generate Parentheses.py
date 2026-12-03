@@ -15,5 +15,5 @@ class Solution(object):
 		if right<left:
 			dfs(left,right+1,s+')')
 
-	dfs(0,0,'')
+	dfs(0, 0, '')
 	return res
