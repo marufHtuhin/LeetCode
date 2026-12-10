@@ -1,47 +1,39 @@
-# LeetCode
+# LeetCode Solutions
 
-Welcome to my **LeetCode** repository! 🎯 This repository contains my solutions to various LeetCode problems. It helps me practice **DSA and problem-solving** and track my progress.
+My solutions to LeetCode problems, written in **Python** and organized by topic. I use this repo to practice data structures and algorithms and to track my problem-solving progress.
 
-## Languages Used
+**415 solutions** covering **412 unique problems** across 17 topics.
 
-I solve problems in the following programming language:
-
-- Python 🐍
+LeetCode profile: [leetcode.com/u/marufHtuhin](https://leetcode.com/u/marufHtuhin)
 
 ## Topics
 
-- Array
-- String
-- Math
-- Sorting
-- Binary Tree
-- Linked List
-- Stack
-- Queue
-- Pointer
-- And more...
+| Topic | Solutions |
+| --- | ---: |
+| [String](String/) | 93 |
+| [Array](Array/) | 90 |
+| [Math](Math/) | 80 |
+| [Greedy](Greedy/) | 38 |
+| [Tree](Tree/) | 14 |
+| [Two Pointers](Two%20Pointers/) | 14 |
+| [Sorting](Sorting/) | 12 |
+| [Easy](Easy/) | 11 |
+| [DP](DP/) | 10 |
+| [BFS](BFS/) | 9 |
+| [Binary Search](Binary%20Search/) | 9 |
+| [DFS](DFS/) | 8 |
+| [Stack](Stack/) | 8 |
+| [Linked List](Linked%20List/) | 7 |
+| [Heap](Heap/) | 5 |
+| [Graph](Graph/) | 4 |
+| [Queue](Queue/) | 3 |
 
-## Contact
+## Naming
 
-Feel free to connect with me:
-Daily coding practice.
+Each file is named after the problem number and title, for example `1. Two Sum.py`, and placed in the folder of its main topic.
 
-<p>
+## Connect
 
-  <a href="https://www.linkedin.com/in/marufhtuhin">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-
-  <a href="https://www.facebook.com/marufhasan.maruftuhin">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-
-  <a href="https://www.instagram.com/_maruf007">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-
-  <a href="https://x.com/_maruf007">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-
-</p>
+- Portfolio: [marufhtuhin.dev](https://marufhtuhin.dev)
+- LinkedIn: [linkedin.com/in/marufhtuhin](https://www.linkedin.com/in/marufhtuhin)
+- GitHub: [github.com/marufHtuhin](https://github.com/marufHtuhin)
