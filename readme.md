@@ -2,7 +2,7 @@
 
 My solutions to LeetCode problems, written in **Python** and organized by topic. I use this repo to practice data structures and algorithms and to track my problem-solving progress.
 
-**415 solutions** covering **412 unique problems** across 17 topics.
+**415 solutions** covering **412 unique problems** across 15+ topics.
 
 LeetCode profile: [leetcode.com/u/marufHtuhin](https://leetcode.com/u/marufHtuhin)
 
