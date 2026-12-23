@@ -1,3 +1,4 @@
+from itertools import permutations
 class Solution(object):
     def numTilePossibilities(self, tiles):
         """
